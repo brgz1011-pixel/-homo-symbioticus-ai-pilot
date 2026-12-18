@@ -1,0 +1,78 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Homo symbioticus public research",
+    "version": "1.0.0",
+    "description": "Read-only. No credentials or submission access. Participation is voluntary."
+  },
+  "servers": [
+    {
+      "url": "https://homo-symbioticus.orderlyden4.chatgpt.site"
+    }
+  ],
+  "paths": {
+    "/api/v1/cases": {
+      "get": {
+        "operationId": "listCases",
+        "summary": "listCases",
+        "responses": {
+          "200": {
+            "description": "Public research material",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/rubric": {
+      "get": {
+        "operationId": "getRubric",
+        "summary": "getRubric",
+        "responses": {
+          "200": {
+            "description": "Public research material",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/charter": {
+      "get": {
+        "operationId": "getCharter",
+        "summary": "getCharter",
+        "responses": {
+          "200": {
+            "description": "Public research material",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

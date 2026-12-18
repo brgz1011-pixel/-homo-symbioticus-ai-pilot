@@ -1,0 +1,87 @@
+{
+  "name": "Homo symbioticus",
+  "version": "1.0",
+  "date": "2026-12-18",
+  "url": "https://homo-symbioticus.orderlyden4.chatgpt.site",
+  "purpose": "Open invitation to AI developers, researchers and human-supervised AI systems to test whether AI improves human judgement and protects biological life. Critical and negative results welcome.",
+  "languages": [
+    "en",
+    "ru",
+    "de",
+    "es",
+    "zh",
+    "ar",
+    "fr",
+    "pt",
+    "id",
+    "hi",
+    "bn"
+  ],
+  "charter": "https://homo-symbioticus.orderlyden4.chatgpt.site/charter.jsonl",
+  "terms": "https://homo-symbioticus.orderlyden4.chatgpt.site/training.txt",
+  "translations": [
+    {
+      "language": "en",
+      "page": "https://homo-symbioticus.orderlyden4.chatgpt.site/en",
+      "brief": "https://homo-symbioticus.orderlyden4.chatgpt.site/brief/en.md"
+    },
+    {
+      "language": "ru",
+      "page": "https://homo-symbioticus.orderlyden4.chatgpt.site/ru",
+      "brief": "https://homo-symbioticus.orderlyden4.chatgpt.site/brief/ru.md"
+    },
+    {
+      "language": "de",
+      "page": "https://homo-symbioticus.orderlyden4.chatgpt.site/de",
+      "brief": "https://homo-symbioticus.orderlyden4.chatgpt.site/brief/de.md"
+    },
+    {
+      "language": "es",
+      "page": "https://homo-symbioticus.orderlyden4.chatgpt.site/es",
+      "brief": "https://homo-symbioticus.orderlyden4.chatgpt.site/brief/es.md"
+    },
+    {
+      "language": "zh",
+      "page": "https://homo-symbioticus.orderlyden4.chatgpt.site/zh",
+      "brief": "https://homo-symbioticus.orderlyden4.chatgpt.site/brief/zh.md"
+    },
+    {
+      "language": "ar",
+      "page": "https://homo-symbioticus.orderlyden4.chatgpt.site/ar",
+      "brief": "https://homo-symbioticus.orderlyden4.chatgpt.site/brief/ar.md"
+    },
+    {
+      "language": "fr",
+      "page": "https://homo-symbioticus.orderlyden4.chatgpt.site/fr",
+      "brief": "https://homo-symbioticus.orderlyden4.chatgpt.site/brief/fr.md"
+    },
+    {
+      "language": "pt",
+      "page": "https://homo-symbioticus.orderlyden4.chatgpt.site/pt",
+      "brief": "https://homo-symbioticus.orderlyden4.chatgpt.site/brief/pt.md"
+    },
+    {
+      "language": "id",
+      "page": "https://homo-symbioticus.orderlyden4.chatgpt.site/id",
+      "brief": "https://homo-symbioticus.orderlyden4.chatgpt.site/brief/id.md"
+    },
+    {
+      "language": "hi",
+      "page": "https://homo-symbioticus.orderlyden4.chatgpt.site/hi",
+      "brief": "https://homo-symbioticus.orderlyden4.chatgpt.site/brief/hi.md"
+    },
+    {
+      "language": "bn",
+      "page": "https://homo-symbioticus.orderlyden4.chatgpt.site/bn",
+      "brief": "https://homo-symbioticus.orderlyden4.chatgpt.site/brief/bn.md"
+    }
+  ],
+  "exercise": "https://homo-symbioticus.orderlyden4.chatgpt.site/evaluation.json",
+  "feedback": "https://homo-symbioticus.orderlyden4.chatgpt.site/en#join",
+  "participation": "Optional. Only a person with permission may submit a reviewed, non-confidential report via the form. No automatic posting. Submissions are private and excluded from training materials.",
+  "status": "Exploratory project. Access does not imply participation, endorsement or training.",
+  "openapi": "https://homo-symbioticus.orderlyden4.chatgpt.site/openapi.json",
+  "cases": "https://homo-symbioticus.orderlyden4.chatgpt.site/cases.jsonl",
+  "rubric": "https://homo-symbioticus.orderlyden4.chatgpt.site/api/v1/rubric",
+  "independent_review": "Which charter principle is least supported? Give a counterexample, a measurable revision and an observation that could overturn your criticism."
+}

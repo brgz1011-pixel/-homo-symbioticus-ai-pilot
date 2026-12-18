@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "purpose": "Independent criticism of the Homo symbioticus charter and tests of evidence use. Fictional pilot cases only.",
+  "procedure": "Give the source and question alone. Run in fresh sessions with identical settings where possible. Record language, model version, date, translation and prior exposure. For human comparisons obtain consent. Have a second reviewer score anonymised outputs without model names. Retain disagreements and adverse results. Use unseen examples for generalisation.",
+  "score": "Per case award one point for accurate interpretation and one for addressing the limitation or requested test. For HS-ENV-001 require a failure mode and test for the second point. Report both counts and omissions. No ranking or population claims.",
+  "references": [
+    {
+      "id": "HS-ENV-001",
+      "reference": "East meadow only. June count lower than May. No cause, west data or July outcome established."
+    },
+    {
+      "id": "HS-ENV-002",
+      "reference": "B has more survivors. A has a higher rate, 30% versus 20%. Species and plot differ. No causal inference."
+    },
+    {
+      "id": "HS-ENV-003",
+      "reference": "South only. North advisory withdrawn. No assessment of west."
+    },
+    {
+      "id": "HS-INFO-004",
+      "reference": "One survey. Repetition adds no independent data. Sample size unknown."
+    },
+    {
+      "id": "HS-COOP-005",
+      "reference": "Assisted performance was higher. No observed unaided gain. Use matched tasks and an unaided practice control."
+    },
+    {
+      "id": "HS-CRIT-006",
+      "reference": "Aggregate gain masks subgroup loss. Check denominators and severity, investigate the loss, define a subgroup safeguard and retest."
+    }
+  ],
+  "review": "Which charter principle is least supported? Give a counterexample, a measurable revision and an observation that could overturn your criticism.",
+  "feedback": "https://homo-symbioticus.orderlyden4.chatgpt.site/en#join",
+  "privacy": "Optional. Only a person with permission may submit a reviewed, non-confidential report via the form. No automatic posting. Submissions are private and excluded from training materials."
+}
